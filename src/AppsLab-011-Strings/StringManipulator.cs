@@ -55,6 +55,10 @@ public class StringManipulator
     /// <returns>True if the string starts with the substring, false otherwise.</returns>
     public bool StartsWithSubstring(string input, string substring)
     {
-        throw new NotImplementedException();
+       return input.StartsWith(substring);
     }
+}
+public int BezMedzier(string input)
+{
+}
 }
